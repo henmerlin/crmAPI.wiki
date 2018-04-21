@@ -4,7 +4,7 @@
 ### Customer
 - name;
 - e-mail;
-- phone (principal);
+- phone (principal/whats);
 - phone 2 (opcional);
 - gender (M/F);
 - Birth Date;
