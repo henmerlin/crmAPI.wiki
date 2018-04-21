@@ -13,9 +13,3 @@
 - data última atualização;
 
 
-## Sistema
-### Usuário
-- nome;
-- e-mail;
-- senha (hash);
-
