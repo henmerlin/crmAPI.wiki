@@ -15,6 +15,7 @@
 
 ## System
 ### User
+- name;
 - e-mail;
 - password (hash);
 
